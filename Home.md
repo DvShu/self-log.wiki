@@ -1,3 +1,6 @@
+## 语言
+[英语](https://github.com/DvShu/self-log '英语') | 简体中文
+## 描述
 基于 [log4js](https://log4js-node.github.io/log4js-node/index.html "log4js") 的日志记录.
 ### 安装
 ```
